@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ilan": {
+      "type": "http",
+      "url": "https://ilan.yesh-click.com/api/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "ilan",
+  "description": "אילן משפחתי — גישה לאילנות המשפחה שלך מתוך קלוד",
+  "owner": {
+    "name": "shlomoi10",
+    "url": "https://github.com/shlomoi10"
+  },
+  "plugins": [
+    {
+      "name": "ilan",
+      "source": "./plugins/ilan",
+      "description": "חיבור לאילנות המשפחה שלך באילן (ilan.yesh-click.com): חיפוש אנשים, פרטי בני משפחה, ימי הולדת עבריים וסקירת אילן",
+      "version": "1.0.0"
+    }
+  ]
+}

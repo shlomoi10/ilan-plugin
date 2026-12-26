@@ -1,0 +1,22 @@
+{
+  "name": "ilan",
+  "displayName": "אילן משפחתי",
+  "version": "1.0.0",
+  "description": "גישת קריאה לאילנות המשפחה שלך: רשימת אילנות, חיפוש אנשים, כרטיסי בני משפחה עם תאריכים עבריים, ימי הולדת וסקירת אילן. מתחבר עם חשבון האילן שלך באישור מאובטח (OAuth).",
+  "author": {
+    "name": "shlomoi10",
+    "url": "https://github.com/shlomoi10"
+  },
+  "homepage": "https://ilan.yesh-click.com",
+  "repository": "https://github.com/shlomoi10/ilan-plugin",
+  "keywords": [
+    "family",
+    "genealogy",
+    "hebrew",
+    "family-tree",
+    "אילן",
+    "משפחה"
+  ],
+  "mcpServers": "./.mcp.json",
+  "icon": "./icon.png"
+}
