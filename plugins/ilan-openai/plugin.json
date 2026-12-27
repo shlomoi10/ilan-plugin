@@ -40,7 +40,10 @@
         ],
         "brandColor": "#2563EB",
         "composerIcon": "./assets/icon.png",
-        "logo": "./assets/logo.png"
+        "logo": "./assets/logo.png",
+        "privacyPolicyURL": "https://ilan.yesh-click.com/app/privacy",
+        "termsOfServiceURL": "https://ilan.yesh-click.com/app/terms",
+        "supportURL": "https://ilan.yesh-click.com/app/support"
       }
     }
   }
