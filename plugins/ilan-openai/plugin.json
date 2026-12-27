@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ilan",
+  "version": "1.0.2",
+  "description": "גישת קריאה לאילנות המשפחה שלך באילן: חיפוש אנשים, כרטיסי בני משפחה עם תאריכים עבריים, ימי הולדת וסקירת אילן.",
+  "author": {
+    "name": "יש קליק",
+    "url": "https://github.com/shlomoi10"
+  },
+  "homepage": "https://ilan.yesh-click.com",
+  "repository": "https://github.com/shlomoi10/ilan-plugin",
+  "keywords": ["משפחה", "אילן", "גנאלוגיה", "עברית", "ימי-הולדת"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "אילן משפחתי",
+        "shortDescription": "אילני המשפחה שלך בעברית",
+        "longDescription": "מתחבר לחשבון שלך באתר אילן (ilan.yesh-click.com) ונותן גישת קריאה לאילנות המשפחה שלך: חיפוש אנשים לפי שם, כרטיס מלא של כל אדם עם תאריכים עבריים ולועזיים, הורים, בני זוג וילדים, ימי הולדת בחודש העברי הנוכחי וסקירת אילן. הגישה מאובטחת באישור OAuth וכל משתמש רואה רק את האילנות שיש לו הרשאה אליהם. קריאה בלבד — אין שינוי או מחיקה של נתונים.",
+        "developerName": "יש קליק",
+        "category": "Productivity",
+        "capabilities": ["חיפוש אנשים באילן", "ימי הולדת עבריים", "כרטיסי בני משפחה", "סקירת אילן"],
+        "websiteURL": "https://ilan.yesh-click.com",
+        "defaultPrompt": [
+          "אילו אילנות משפחה יש לי?",
+          "למי במשפחה יש יום הולדת החודש?",
+          "חפש במשפחה אדם לפי שם ותראה לי את הכרטיס שלו"
+        ],
+        "brandColor": "#2563EB",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}
