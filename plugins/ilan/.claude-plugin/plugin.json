@@ -1,10 +1,10 @@
 {
   "name": "ilan",
   "displayName": "אילן משפחתי",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "גישת קריאה לאילנות המשפחה שלך: רשימת אילנות, חיפוש אנשים, כרטיסי בני משפחה עם תאריכים עבריים, ימי הולדת וסקירת אילן. מתחבר עם חשבון האילן שלך באישור מאובטח (OAuth).",
   "author": {
-    "name": "shlomoi10",
+    "name": "יש קליק",
     "url": "https://github.com/shlomoi10"
   },
   "homepage": "https://ilan.yesh-click.com",
