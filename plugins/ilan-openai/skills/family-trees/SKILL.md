@@ -22,6 +22,8 @@ The `ilan` MCP server exposes the user's family trees at ilan.yesh-click.com. Tr
 - `search_people` — name search in one tree or across all of them. Hebrew names work best; nicknames match too (e.g. שלי matches שלמה). Returns person ids, parent names, and a relationship label like "הבן של חיה אסתר וולף".
 - `get_person` — full card: Hebrew and civil birth/death dates, parents, partner, children, contact details when permitted.
 - `list_birthdays` — birthdays in the current Hebrew month, one tree or all of them.
+- `list_all_birthdays` — every birthday in the current Hebrew year, grouped by month. Use for year-wide questions the monthly tool cannot answer. Adar display follows the current year: in a non-leap year Adar I/II birthdays appear in Adar with a parenthetical note of the original month; in a leap year plain-Adar birthdays appear in Adar II with no note.
+- `get_branch_stats` — descendant statistics for one person: children, grandchildren, great-grandchildren and beyond, with gender and living/deceased breakdown per generation. Use for "how many descendants does X have" or branch size questions.
 - `get_tree_overview` — tree statistics: size, founders, generation count.
 
 ## How to answer
