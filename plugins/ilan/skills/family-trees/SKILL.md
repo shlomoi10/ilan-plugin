@@ -24,7 +24,7 @@ The `ilan` MCP server exposes the user's family trees at ilan.yesh-click.com. Tr
 - `list_birthday_months` — the months of the current Hebrew year with birthday counts only, no personal data. Use first for year-wide birthday questions, then drill into the month the user cares about.
 - `list_birthdays` — birthdays in one Hebrew month of the current year, one tree or all of them. Without `month` it returns the current month; otherwise pass the exact month name from `list_birthday_months`. Adar display follows the current year: in a non-leap year Adar I/II birthdays appear in Adar with a parenthetical note of the original month; in a leap year plain-Adar birthdays appear in Adar II with no note.
 - `get_branch_stats` — descendant statistics for one person: children, grandchildren, great-grandchildren and beyond, with gender and living/deceased breakdown per generation. Use for "how many descendants does X have" or branch size questions.
-- `get_branch_image` — renders a PNG picture of a family branch: the root person or couple, their children and the children's partners, with descendant counts. Use when the user asks to see, draw or produce an image of a branch or family. The tool result already is the image — present it directly, never describe a file path instead.
+- `get_branch_image` — renders a picture of a family branch: the root person or couple, their children and the children's partners, in the same design as the site's share image. Use when the user asks to see, draw or produce an image of a branch or family. The tool result already is the image — present it directly, never describe a file path instead.
 - `get_tree_overview` — tree statistics: size, founders, generation count.
 
 ## How to answer
