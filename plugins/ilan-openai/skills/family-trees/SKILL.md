@@ -17,7 +17,8 @@ The `ilan` MCP server exposes the user's family trees at ilan.yesh-click.com. Tr
 
 ## Tools
 
-- `list_trees` — every tree the user can read, with per-tree permissions. Call this first when the tree is unknown; a user often belongs to several trees.
+- `list_trees` — accessible trees, permissions and `myPersonId` per tree. A null ID means no linked card, not that the user is absent from the tree.
+- `get_my_branch` — use for "me", "my siblings", or "my family". Pass `treeId` for one tree or omit it for all. Keep branches separate. Never infer identity by name when `linked` is false. Cards include `canEdit`; visibility alone does not authorize changes. `sharedParentIds` and `viaChildIds` explain sibling and grandchild links. A single recorded shared parent does not prove the other parent differs.
 - `search_people` — name search in one tree or across all of them. Hebrew names work best; nicknames match too (e.g. שלי matches שלמה). Returns person ids, parent names, and a relationship label like "הבן של חיה אסתר וולף".
 - `get_person` — full card: Hebrew and civil birth/death dates, parents, partner, children, contact details when permitted.
 - `list_birthdays` — birthdays in the current Hebrew month, one tree or all of them.
@@ -28,5 +29,5 @@ The `ilan` MCP server exposes the user's family trees at ilan.yesh-click.com. Tr
 - Answer in the user's language. The data is Hebrew; keep Hebrew names as-is (use `<bdi>`-style isolation mentally — never reorder or transliterate unless asked).
 - Hebrew dates matter in this domain. Always include the Hebrew date alongside the civil one when both exist.
 - A death date means the person is deceased — use past tense and mention יahrzeit-relevant dates when asked about memorial timing.
-- Relationship labels are relative to the family line, not necessarily to the user. If the user asks "how are we related", find the user in the tree first (their account-linked card), then reason through parents/partner/children chains using `get_person`.
+- Relationship labels are relative to the family line, not necessarily to the user. For "how are we related", start at `get_my_branch`, find the relative with `search_people` and trace confirmed links using `get_person` in that same tree. For branch birthdays, match `list_birthdays` by both tree and person ID.
 - When a search returns no results, try variations: first name only, surname only, or a nickname.
