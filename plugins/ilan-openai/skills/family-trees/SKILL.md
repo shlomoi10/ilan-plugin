@@ -21,9 +21,10 @@ The `ilan` MCP server exposes the user's family trees at ilan.yesh-click.com. Tr
 - `get_my_branch` — use for "me", "my siblings", or "my family". Pass `treeId` for one tree or omit it for all. Keep branches separate. Never infer identity by name when `linked` is false. Cards include `canEdit`; visibility alone does not authorize changes. `sharedParentIds` and `viaChildIds` explain sibling and grandchild links. A single recorded shared parent does not prove the other parent differs.
 - `search_people` — name search in one tree or across all of them. Hebrew names work best; nicknames match too (e.g. שלי matches שלמה). Returns person ids, parent names, and a relationship label like "הבן של חיה אסתר וולף".
 - `get_person` — full card: Hebrew and civil birth/death dates, parents, partner, children, contact details when permitted.
-- `list_birthdays` — birthdays in the current Hebrew month, one tree or all of them.
-- `list_all_birthdays` — every birthday in the current Hebrew year, grouped by month. Use for year-wide questions the monthly tool cannot answer. Adar display follows the current year: in a non-leap year Adar I/II birthdays appear in Adar with a parenthetical note of the original month; in a leap year plain-Adar birthdays appear in Adar II with no note.
+- `list_birthday_months` — the months of the current Hebrew year with birthday counts only, no personal data. Use first for year-wide birthday questions, then drill into the month the user cares about.
+- `list_birthdays` — birthdays in one Hebrew month of the current year, one tree or all of them. Without `month` it returns the current month; otherwise pass the exact month name from `list_birthday_months`. Adar display follows the current year: in a non-leap year Adar I/II birthdays appear in Adar with a parenthetical note of the original month; in a leap year plain-Adar birthdays appear in Adar II with no note.
 - `get_branch_stats` — descendant statistics for one person: children, grandchildren, great-grandchildren and beyond, with gender and living/deceased breakdown per generation. Use for "how many descendants does X have" or branch size questions.
+- `get_branch_image` — renders a PNG picture of a family branch: the root person or couple, their children and the children's partners, with descendant counts. Use when the user asks to see, draw or produce an image of a branch or family. The tool result already is the image — present it directly, never describe a file path instead.
 - `get_tree_overview` — tree statistics: size, founders, generation count.
 
 ## How to answer
