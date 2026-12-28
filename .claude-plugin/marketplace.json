@@ -10,7 +10,7 @@
       "name": "ilan",
       "source": "./plugins/ilan",
       "description": "חיבור לאילנות המשפחה שלך באילן (ilan.yesh-click.com): חיפוש אנשים, פרטי בני משפחה, ימי הולדת עבריים וסקירת אילן",
-      "version": "1.3.0"
+      "version": "1.4.0"
     }
   ]
 }
